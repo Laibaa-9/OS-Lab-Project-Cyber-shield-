@@ -1,0 +1,164 @@
+2026-11-21 14:41:47 | INFO | START | CyberShield 2.6 started (dry-run=0, read-only=1, clamav=0)
+2026-11-21 14:41:47 | INFO | AUTH | Operator authenticated (0 failed attempt(s) before success)
+2026-11-21 14:41:47 | INFO | CONFIG | 3 trusted device rule(s) loaded
+2026-11-21 14:41:47 | INFO | EXISTING | 1-1 0e0f:0003 "VMware Virtual USB Mouse" present at start-up (trusted)
+2026-11-21 14:41:47 | INFO | EXISTING | 2-1 0000:1234 "ProductCode" present at start-up (trusted)
+2026-11-21 14:41:47 | INFO | START | Monitoring USB events (press Ctrl+C to stop)
+2026-11-21 14:41:55 | INFO | MOUNT | 2-1 not mounted by the desktop: inspection mount /dev/sdb1 at /run/cybershield/2-1 (read-only)
+2026-11-21 14:41:55 | INFO | MOUNT | 2-1 /dev/sdb1 mounted at /run/cybershield/2-1 (vfat, 8051064832 bytes, 7620460544 free)
+2026-11-21 14:41:55 | INFO | READONLY | /run/cybershield/2-1 mounted read-only for inspection
+2026-11-21 14:41:55 | ALERT | FILE_ALERT | 2-1 /run/cybershield/2-1/VMware-workstation-full-17.6.4-24832109.exe - Executable or script file
+2026-11-21 14:41:55 | WARN | SCAN | 2-1 completed: files=37 directories=4 alerts=1 malware=0
+2026-11-21 14:41:55 | INFO | MOUNT | 2-1 inspection mount released
+2026-11-21 14:42:23 | INFO | ADD | 2-2 346d:5678 "Disk 2.0" manufacturer=USB serial=3120941177759270099 class=Mass storage speed=480Mbps
+2026-11-21 14:42:23 | INFO | ALLOW | 2-2 346d:5678 "Disk 2.0" - trusted device (whitelist match)
+2026-11-21 14:42:27 | INFO | MOUNT | 2-2 /dev/sdc1 mounted at /run/media/laiba/C583-4EFF (vfat, 125813587968 bytes, 119713431552 free)
+2026-11-21 14:42:27 | INFO | READONLY | /run/media/laiba/C583-4EFF remounted read-only (noexec, nosuid, nodev)
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task4.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task2.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task 5(1).exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task 5.1A.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab5 (1).exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab 5(2).exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab 5(3).exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab 5(b).exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/LAB 6 TASK 1.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/if else 2.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab6B task 1.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Access 2013.lnk - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/tayyiba assigment 3.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/timer.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/Untitled1.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/Untitled2.exe - Executable or script file
+2026-11-21 14:42:28 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/Untitled3.exe - Executable or script file
+2026-11-21 14:42:29 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/MOVIEEE/BlazorApp7/BlazorApp7/bin/Debug/net10.0/BlazorApp7.exe - Executable or script file
+2026-11-21 14:42:30 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/MOVIEEE/BlazorApp7/BlazorApp7/obj/Debug/net10.0/apphost.exe - Executable or script file
+2026-11-21 14:42:31 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BlazorToDoApp/BlazorToDoApp/bin/Debug/net10.0/BlazorToDoApp.exe - Executable or script file
+2026-11-21 14:42:32 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BlazorToDoApp/BlazorToDoApp/obj/Debug/net10.0/apphost.exe - Executable or script file
+2026-11-21 14:42:33 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/GreetingApp/GreetingApp/bin/Debug/net8.0/GreetingApp.exe - Executable or script file
+2026-11-21 14:42:34 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/GreetingApp/GreetingApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:35 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/UserRegistrationApp/UserRegistrationApp/bin/Debug/net8.0/UserRegistrationApp.exe - Executable or script file
+2026-11-21 14:42:36 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/UserRegistrationApp/UserRegistrationApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:37 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProfessionalCounterDashboard/ProfessionalCounterDashboard/bin/Debug/net8.0/ProfessionalCounterDashboard.exe - Executable or script file
+2026-11-21 14:42:37 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProfessionalCounterDashboard/ProfessionalCounterDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:41 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/AuthStateApp/AuthStateApp/bin/Debug/net8.0/AuthStateApp.exe - Executable or script file
+2026-11-21 14:42:41 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/AuthStateApp/AuthStateApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:43 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/NotificationSystem/NotificationSystem/bin/Debug/net8.0/NotificationSystem.exe - Executable or script file
+2026-11-21 14:42:43 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/NotificationSystem/NotificationSystem/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:45 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProThemeDashboard/ProThemeDashboard/bin/Debug/net8.0/ProThemeDashboard.exe - Executable or script file
+2026-11-21 14:42:46 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProThemeDashboard/ProThemeDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:48 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/TaskFlowDashboard/TaskFlowDashboard/bin/Debug/net8.0/TaskFlowDashboard.exe - Executable or script file
+2026-11-21 14:42:49 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/TaskFlowDashboard/TaskFlowDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:51 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BindingEventsParameters (1)/BindingEventsParameters/BindingEventsParameters/bin/Debug/net8.0/BindingEventsParameters.exe - Executable or script file
+2026-11-21 14:42:51 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BindingEventsParameters (1)/BindingEventsParameters/BindingEventsParameters/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:42:53 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Visual Studio.lnk - Executable or script file
+2026-11-21 14:42:53 | WARN | SCAN | 2-2 completed: files=2160 directories=895 alerts=38 malware=0
+2026-11-21 14:55:16 | INFO | REMOVE | 2-1 0000:1234 "ProductCode" disconnected
+2026-11-21 14:55:33 | INFO | ADD | 2-1 0000:1234 "ProductCode" manufacturer=VendorCode serial=6025235318 class=Mass storage speed=480Mbps
+2026-11-21 14:55:33 | INFO | ALLOW | 2-1 0000:1234 "ProductCode" - trusted device (whitelist match)
+2026-11-21 14:55:43 | INFO | MOUNT | 2-1 not mounted by the desktop: inspection mount /dev/sdb1 at /run/cybershield/2-1 (read-only)
+2026-11-21 14:55:43 | INFO | MOUNT | 2-1 /dev/sdb1 mounted at /run/cybershield/2-1 (vfat, 8051064832 bytes, 7620460544 free)
+2026-11-21 14:55:43 | INFO | READONLY | /run/cybershield/2-1 mounted read-only for inspection
+2026-11-21 14:55:43 | ALERT | FILE_ALERT | 2-1 /run/cybershield/2-1/VMware-workstation-full-17.6.4-24832109.exe - Executable or script file
+2026-11-21 14:55:43 | WARN | SCAN | 2-1 completed: files=37 directories=4 alerts=1 malware=0
+2026-11-21 14:55:44 | INFO | MOUNT | 2-1 inspection mount released
+2026-11-21 14:57:19 | INFO | REMOVE | 2-2 346d:5678 "Disk 2.0" disconnected
+2026-11-21 14:57:35 | INFO | ADD | 2-2 346d:5678 "Disk 2.0" manufacturer=USB serial=3120941177759270099 class=Mass storage speed=480Mbps
+2026-11-21 14:57:35 | INFO | ALLOW | 2-2 346d:5678 "Disk 2.0" - trusted device (whitelist match)
+2026-11-21 14:57:39 | INFO | MOUNT | 2-2 /dev/sdc1 mounted at /run/media/laiba/C583-4EFF (vfat, 125813587968 bytes, 119713431552 free)
+2026-11-21 14:57:39 | INFO | READONLY | /run/media/laiba/C583-4EFF remounted read-only (noexec, nosuid, nodev)
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task4.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task2.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task 5(1).exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/task 5.1A.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab5 (1).exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab 5(2).exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab 5(3).exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab 5(b).exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/LAB 6 TASK 1.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/if else 2.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/lab6B task 1.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Access 2013.lnk - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/tayyiba assigment 3.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/timer.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/Untitled1.exe - Executable or script file
+2026-11-21 14:57:39 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/Untitled2.exe - Executable or script file
+2026-11-21 14:57:40 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Documents/Untitled3.exe - Executable or script file
+2026-11-21 14:57:40 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/MOVIEEE/BlazorApp7/BlazorApp7/bin/Debug/net10.0/BlazorApp7.exe - Executable or script file
+2026-11-21 14:57:42 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/MOVIEEE/BlazorApp7/BlazorApp7/obj/Debug/net10.0/apphost.exe - Executable or script file
+2026-11-21 14:57:43 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BlazorToDoApp/BlazorToDoApp/bin/Debug/net10.0/BlazorToDoApp.exe - Executable or script file
+2026-11-21 14:57:44 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BlazorToDoApp/BlazorToDoApp/obj/Debug/net10.0/apphost.exe - Executable or script file
+2026-11-21 14:57:45 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/GreetingApp/GreetingApp/bin/Debug/net8.0/GreetingApp.exe - Executable or script file
+2026-11-21 14:57:45 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/GreetingApp/GreetingApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:57:47 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/UserRegistrationApp/UserRegistrationApp/bin/Debug/net8.0/UserRegistrationApp.exe - Executable or script file
+2026-11-21 14:57:47 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/UserRegistrationApp/UserRegistrationApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:57:49 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProfessionalCounterDashboard/ProfessionalCounterDashboard/bin/Debug/net8.0/ProfessionalCounterDashboard.exe - Executable or script file
+2026-11-21 14:57:49 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProfessionalCounterDashboard/ProfessionalCounterDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:57:59 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/AuthStateApp/AuthStateApp/bin/Debug/net8.0/AuthStateApp.exe - Executable or script file
+2026-11-21 14:57:59 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/AuthStateApp/AuthStateApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:58:01 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/NotificationSystem/NotificationSystem/bin/Debug/net8.0/NotificationSystem.exe - Executable or script file
+2026-11-21 14:58:01 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/NotificationSystem/NotificationSystem/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:58:03 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProThemeDashboard/ProThemeDashboard/bin/Debug/net8.0/ProThemeDashboard.exe - Executable or script file
+2026-11-21 14:58:03 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/ProThemeDashboard/ProThemeDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:58:05 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/TaskFlowDashboard/TaskFlowDashboard/bin/Debug/net8.0/TaskFlowDashboard.exe - Executable or script file
+2026-11-21 14:58:06 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/TaskFlowDashboard/TaskFlowDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:58:08 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BindingEventsParameters (1)/BindingEventsParameters/BindingEventsParameters/bin/Debug/net8.0/BindingEventsParameters.exe - Executable or script file
+2026-11-21 14:58:08 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/BindingEventsParameters (1)/BindingEventsParameters/BindingEventsParameters/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 14:58:10 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/C583-4EFF/Visual Studio.lnk - Executable or script file
+2026-11-21 14:58:10 | WARN | SCAN | 2-2 completed: files=2288 directories=896 alerts=38 malware=0
+2026-11-21 15:12:39 | INFO | STOP | CyberShield stopped. devices=3 allowed=3 blocked=0 alerts=4
+2026-11-21 15:16:07 | INFO | START | CyberShield 2.6 started (dry-run=0, read-only=1, clamav=0)
+2026-11-21 15:16:07 | INFO | AUTH | Operator authenticated (0 failed attempt(s) before success)
+2026-11-21 15:16:07 | INFO | CONFIG | 3 trusted device rule(s) loaded
+2026-11-21 15:16:07 | INFO | EXISTING | 1-1 0e0f:0003 "VMware Virtual USB Mouse" present at start-up (trusted)
+2026-11-21 15:16:07 | INFO | START | Monitoring USB events (press Ctrl+C to stop)
+2026-11-21 15:16:17 | INFO | ADD | 2-1 346d:5678 "Disk 2.0" manufacturer=USB serial=3120941177759270099 class=Mass storage speed=480Mbps
+2026-11-21 15:16:17 | INFO | ALLOW | 2-1 346d:5678 "Disk 2.0" - trusted device (whitelist match)
+2026-11-21 15:16:23 | INFO | MOUNT | 2-1 /dev/sdb1 mounted at /run/media/laiba/C583-4EFF (vfat, 125813587968 bytes, 119713431552 free)
+2026-11-21 15:16:23 | INFO | READONLY | /run/media/laiba/C583-4EFF remounted read-only (noexec, nosuid, nodev)
+2026-11-21 15:16:23 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/task4.exe - Executable or script file
+2026-11-21 15:16:23 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/task2.exe - Executable or script file
+2026-11-21 15:16:23 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/task 5(1).exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/task 5.1A.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/lab5 (1).exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/lab 5(2).exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/lab 5(3).exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/lab 5(b).exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/LAB 6 TASK 1.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/if else 2.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/lab6B task 1.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Access 2013.lnk - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Documents/tayyiba assigment 3.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Documents/timer.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Documents/Untitled1.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Documents/Untitled2.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Documents/Untitled3.exe - Executable or script file
+2026-11-21 15:16:24 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/MOVIEEE/BlazorApp7/BlazorApp7/bin/Debug/net10.0/BlazorApp7.exe - Executable or script file
+2026-11-21 15:16:26 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/MOVIEEE/BlazorApp7/BlazorApp7/obj/Debug/net10.0/apphost.exe - Executable or script file
+2026-11-21 15:16:28 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/BlazorToDoApp/BlazorToDoApp/bin/Debug/net10.0/BlazorToDoApp.exe - Executable or script file
+2026-11-21 15:16:29 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/BlazorToDoApp/BlazorToDoApp/obj/Debug/net10.0/apphost.exe - Executable or script file
+2026-11-21 15:16:30 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/GreetingApp/GreetingApp/bin/Debug/net8.0/GreetingApp.exe - Executable or script file
+2026-11-21 15:16:30 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/GreetingApp/GreetingApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:32 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/UserRegistrationApp/UserRegistrationApp/bin/Debug/net8.0/UserRegistrationApp.exe - Executable or script file
+2026-11-21 15:16:32 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/UserRegistrationApp/UserRegistrationApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:34 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/ProfessionalCounterDashboard/ProfessionalCounterDashboard/bin/Debug/net8.0/ProfessionalCounterDashboard.exe - Executable or script file
+2026-11-21 15:16:34 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/ProfessionalCounterDashboard/ProfessionalCounterDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:39 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/AuthStateApp/AuthStateApp/bin/Debug/net8.0/AuthStateApp.exe - Executable or script file
+2026-11-21 15:16:39 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/AuthStateApp/AuthStateApp/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:41 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/NotificationSystem/NotificationSystem/bin/Debug/net8.0/NotificationSystem.exe - Executable or script file
+2026-11-21 15:16:41 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/NotificationSystem/NotificationSystem/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:43 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/ProThemeDashboard/ProThemeDashboard/bin/Debug/net8.0/ProThemeDashboard.exe - Executable or script file
+2026-11-21 15:16:44 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/ProThemeDashboard/ProThemeDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:46 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/TaskFlowDashboard/TaskFlowDashboard/bin/Debug/net8.0/TaskFlowDashboard.exe - Executable or script file
+2026-11-21 15:16:47 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/TaskFlowDashboard/TaskFlowDashboard/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:49 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/BindingEventsParameters (1)/BindingEventsParameters/BindingEventsParameters/bin/Debug/net8.0/BindingEventsParameters.exe - Executable or script file
+2026-11-21 15:16:49 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/BindingEventsParameters (1)/BindingEventsParameters/BindingEventsParameters/obj/Debug/net8.0/apphost.exe - Executable or script file
+2026-11-21 15:16:51 | ALERT | FILE_ALERT | 2-1 /run/media/laiba/C583-4EFF/Visual Studio.lnk - Executable or script file
+2026-11-21 15:16:51 | WARN | SCAN | 2-1 completed: files=2160 directories=895 alerts=38 malware=0
+2026-11-21 15:17:08 | INFO | ADD | 2-2 0000:1234 "ProductCode" manufacturer=VendorCode serial=6025235318 class=Mass storage speed=480Mbps
+2026-11-21 15:17:08 | INFO | ALLOW | 2-2 0000:1234 "ProductCode" - trusted device (whitelist match)
+2026-11-21 15:17:11 | INFO | MOUNT | 2-2 /dev/sdc1 mounted at /run/media/laiba/0012-3456 (vfat, 8051064832 bytes, 7620460544 free)
+2026-11-21 15:17:11 | INFO | READONLY | /run/media/laiba/0012-3456 remounted read-only (noexec, nosuid, nodev)
+2026-11-21 15:17:11 | ALERT | FILE_ALERT | 2-2 /run/media/laiba/0012-3456/VMware-workstation-full-17.6.4-24832109.exe - Executable or script file
+2026-11-21 15:17:11 | WARN | SCAN | 2-2 completed: files=37 directories=4 alerts=1 malware=0
+2026-11-21 15:19:11 | INFO | STOP | CyberShield stopped. devices=2 allowed=2 blocked=0 alerts=2
